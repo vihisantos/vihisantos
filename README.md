@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Software+Developer;React+%7C+TypeScript+%7C+JavaScript;Node.js+%7C+Express+%7C+Python+%7C+Flask;Tauri+%7C+Rust+%7C+Vite+%7C+Tailwind;Sempre+aprendendo+coisas+novas!" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Desenvolvedor+Full+Stack;React+%7C+TypeScript+%7C+JavaScript;Node.js+%7C+Express+%7C+Python+%7C+Flask;Tauri+%7C+Rust+%7C+Vite+%7C+Tailwind;Sempre+aprendendo+coisas+novas!" />
 </p>
 
 ---
@@ -12,8 +12,13 @@
 
 <p align="center">
   Sou fundador da <strong>Capybara Holding</strong> e da <strong>Kosmo Roll</strong>, e construo a <strong>VHI Labs</strong> em parceria com a Ingrid.<br/>
-  Desenvolvedor de software com foco em criar produtos, aplicações e soluções digitais — do frontend ao backend e desktop.<br/>
+  Desenvolvedor Full Stack, com foco em criar produtos, aplicações e soluções digitais — do frontend ao backend e desktop.<br/>
   📍 Piracicaba - SP
+</p>
+
+<p align="center">
+  🎓 **Formado em Análise e Desenvolvimento de Sistemas (ADS)**<br/>
+  📚 Atualmente cursando pós-graduação em **Ciência de Dados e Inteligência Artificial**
 </p>
 
 ---
