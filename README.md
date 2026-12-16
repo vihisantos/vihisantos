@@ -40,7 +40,7 @@
 
 ---
 
-<p align="center"><img src="projetos-pessoais.svg" /></p>\n\n<p align="center">Além das organizações, mantenho projetos próprios, incluindo o <a href="https://github.com/vihisantos/LabHub"><strong>LabHub</strong></a>, o <a href="https://github.com/vihisantos/ReservaLab-UAM"><strong>ReservaLab</strong></a> e meu <a href="https://github.com/vihisantos/My.Portfolio"><strong>portfólio pessoal</strong></a>.</p>\n\n<p align="center"><img src="github-stats.svg" /></p>
+<p align="center">Além das organizações, mantenho projetos próprios, incluindo o <a href="https://github.com/vihisantos/LabHub"><strong>LabHub</strong></a>, o <a href="https://github.com/vihisantos/ReservaLab-UAM"><strong>ReservaLab</strong></a> e meu <a href="https://github.com/vihisantos/My.Portfolio"><strong>portfólio pessoal</strong></a>.</p>\n\n<p align="center"><img src="github-stats.svg" /></p>
 
 <p align="center">
   <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vihisantos&theme=gruvbox" />
