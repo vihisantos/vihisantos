@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Software+Developer;React+%7C+TypeScript+%7C+Tauri+%7C+Rust;React+%7C+TypeScript+%7C+Tauri+%7C+Rust;Node.js+%7C+Vite+%7C+Tailwind;JavaScript+%7C+HTML+%7C+CSS;Sempre+aprendendo+coisas+novas!" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Software+Developer;React+%7C+TypeScript+%7C+Tauri+%7C+Rust;Node.js+%7C+Vite+%7C+Tailwind;JavaScript+%7C+HTML+%7C+CSS;Sempre+aprendendo+coisas+novas!" />
 </p>
 
 ---
