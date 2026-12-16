@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=CEO+and+Founder+%40+Capybara+Holding;Full-Stack+Developer;React+%7C+Svelte+%7C+TypeScript;Node.js+•+Vite+•+Tailwind;TypeScript+•+JavaScript+•+HTML+•+CSS;Capybara+Holding+•+GitReady;Sempre+aprendendo+coisas+novas!" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Software+Developer;React+%7C+TypeScript+%7C+Tauri+%7C+Rust;React+%7C+Svelte+%7C+TypeScript;Node.js+•+Vite+•+Tailwind;TypeScript+•+JavaScript+•+HTML+•+CSS;Capybara+Holding+•+GitReady;Sempre+aprendendo+coisas+novas!" />
 </p>
 
 ---
@@ -11,14 +11,14 @@
 <p align="center"><img src="sobre-mim.svg" /></p>
 
 <p align="center">
-  CEO & Founder da <strong>Capybara Holding</strong> — uma organização guarda-chuva dos meus projetos Dev.<br/>
-  Full-stack developer apaixonado por criar soluções modernas, escaláveis e com experiência de impacto.<br/>
+  Sou fundador da <strong>Capybara Holding</strong> e da <strong>Kosmo Roll</strong>, e construo a <strong>VHI Labs</strong> em parceria com a Ingrid.<br/>
+  Desenvolvedor de software com foco em criar produtos, aplicações e soluções digitais — do frontend ao backend e desktop.<br/>
   📍 Piracicaba - SP
 </p>
 
 ---
 
-<p align="center"><img src="organizacoes.svg" /></p>
+<p align="center"><img src="organizacoes.svg" /></p>\n\n<p align="center">Construo iniciativas em diferentes áreas: <a href="https://github.com/Capybara-Holding-S-A"><strong>Capybara Holding</strong></a> e <a href="https://github.com/KOSMO-ROLL-CO"><strong>Kosmo Roll</strong></a>, das quais sou fundador, e <a href="https://github.com/VHI-Labs"><strong>VHI Labs</strong></a>, iniciativa que desenvolvo junto com a Ingrid.</p>
 
 <p align="center">
   <a href="https://github.com/Capybara-Holding-S-A">
@@ -40,7 +40,7 @@
 
 ---
 
-<p align="center"><img src="github-stats.svg" /></p>
+<p align="center"><img src="projetos-pessoais.svg" /></p>\n\n<p align="center">Além das organizações, mantenho projetos próprios, incluindo o <a href="https://github.com/vihisantos/LabHub"><strong>LabHub</strong></a>, o <a href="https://github.com/vihisantos/ReservaLab-UAM"><strong>ReservaLab</strong></a> e meu <a href="https://github.com/vihisantos/My.Portfolio"><strong>portfólio pessoal</strong></a>.</p>\n\n<p align="center"><img src="github-stats.svg" /></p>
 
 <p align="center">
   <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vihisantos&theme=gruvbox" />
