@@ -65,7 +65,7 @@
 <p align="center"><img src="tech-stack.svg" /></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,python,flask,tauri,rust,html,css,vite,tailwind,git,github,vscode,figma,supabase,threejs" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,svelte,nextjs,angular,nodejs,express,python,flask,tauri,rust,html,css,sass,vite,tailwind,git,github,vscode,figma,firebase,supabase,mongodb,mysql,sqlite,threejs" />
 </p>
 
 ---
