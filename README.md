@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Software+Developer;React+%7C+TypeScript+%7C+Tauri+%7C+Rust;Node.js+%7C+Vite+%7C+Tailwind;JavaScript+%7C+HTML+%7C+CSS;Sempre+aprendendo+coisas+novas!" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Software+Developer;React+%7C+TypeScript+%7C+JavaScript;Node.js+%7C+Express+%7C+Python+%7C+Flask;Tauri+%7C+Rust+%7C+Vite+%7C+Tailwind;Sempre+aprendendo+coisas+novas!" />
 </p>
 
 ---
@@ -60,7 +60,7 @@
 <p align="center"><img src="tech-stack.svg" /></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,svelte,nodejs,nextjs,html,css,vite,tailwind,sass,git,github,vscode,figma,postgresql,mysql,mongodb,sqlite,flutter,angular,graphql,firebase,supabase,threejs,fastapi" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,python,flask,tauri,rust,html,css,vite,tailwind,git,github,vscode,figma,supabase,threejs" />
 </p>
 
 ---
@@ -87,4 +87,3 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=556B2F&height=100&section=footer&text=Capybara%20Holding&fontSize=24&fontColor=ffffff" />
 </p>
-
