@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=4A2F1A&height=150&section=header&text=Vitor%20Santos&fontSize=50&fontAlignY=35&fontColor=ffffff&desc=%20CEO%20and%20Founder%20%40%20Capybara%20Holding%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=55" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=4A2F1A&height=150&section=header&text=Vitor%20Santos&fontSize=50&fontAlignY=35&fontColor=ffffff&desc=%20Founder%20%40%20Capybara%20Holding%20%7C%20Founder%20%40%20Kosmo%20Roll%20%7C%20VHI%20Labs&descSize=16&descAlignY=55" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Software+Developer;React+%7C+TypeScript+%7C+Tauri+%7C+Rust;React+%7C+Svelte+%7C+TypeScript;Node.js+•+Vite+•+Tailwind;TypeScript+•+JavaScript+•+HTML+•+CSS;Capybara+Holding+•+GitReady;Sempre+aprendendo+coisas+novas!" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Software+Developer;React+%7C+TypeScript+%7C+Tauri+%7C+Rust;React+%7C+TypeScript+%7C+Tauri+%7C+Rust;Node.js+%7C+Vite+%7C+Tailwind;JavaScript+%7C+HTML+%7C+CSS;Sempre+aprendendo+coisas+novas!" />
 </p>
 
 ---
@@ -18,7 +18,9 @@
 
 ---
 
-<p align="center"><img src="organizacoes.svg" /></p>\n\n<p align="center">Construo iniciativas em diferentes áreas: <a href="https://github.com/Capybara-Holding-S-A"><strong>Capybara Holding</strong></a> e <a href="https://github.com/KOSMO-ROLL-CO"><strong>Kosmo Roll</strong></a>, das quais sou fundador, e <a href="https://github.com/VHI-Labs"><strong>VHI Labs</strong></a>, iniciativa que desenvolvo junto com a Ingrid.</p>
+<p align="center"><img src="organizacoes.svg" /></p>
+
+<p align="center">Construo iniciativas em diferentes áreas: <a href="https://github.com/Capybara-Holding-S-A"><strong>Capybara Holding</strong></a> e <a href="https://github.com/KOSMO-ROLL-CO"><strong>Kosmo Roll</strong></a>, das quais sou fundador, e <a href="https://github.com/VHI-Labs"><strong>VHI Labs</strong></a>, iniciativa que desenvolvo junto com a Ingrid.</p>
 
 <p align="center">
   <a href="https://github.com/Capybara-Holding-S-A">
@@ -40,7 +42,9 @@
 
 ---
 
-<p align="center">Além das organizações, mantenho projetos próprios, incluindo o <a href="https://github.com/vihisantos/LabHub"><strong>LabHub</strong></a>, o <a href="https://github.com/vihisantos/ReservaLab-UAM"><strong>ReservaLab</strong></a> e meu <a href="https://github.com/vihisantos/My.Portfolio"><strong>portfólio pessoal</strong></a>.</p>\n\n<p align="center"><img src="github-stats.svg" /></p>
+<p align="center">Além das organizações, mantenho projetos próprios, incluindo o <a href="https://github.com/vihisantos/LabHub"><strong>LabHub</strong></a>, o <a href="https://github.com/vihisantos/ReservaLab-UAM"><strong>ReservaLab</strong></a> e meu <a href="https://github.com/vihisantos/My.Portfolio"><strong>portfólio pessoal</strong></a>.</p>
+
+<p align="center"><img src="github-stats.svg" /></p>
 
 <p align="center">
   <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vihisantos&theme=gruvbox" />
