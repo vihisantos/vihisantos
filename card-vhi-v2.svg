@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="190" viewBox="0 0 340 190">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#174A83"/><stop offset="1" stop-color="#4A9BE8"/></linearGradient></defs>
+<rect x="1" y="1" width="338" height="188" rx="18" fill="#101722" stroke="#438DD5" stroke-width="1.5"/>
+<rect x="1" y="1" width="338" height="7" rx="4" fill="url(#g)"/>
+<circle cx="43" cy="48" r="22" fill="#438DD5" opacity=".18"/><path d="M28 48h30M43 33v30M32 37l22 22m0-22L32 59" stroke="#83C2FF" stroke-width="1.8" stroke-linecap="round"/><circle cx="43" cy="48" r="8" fill="none" stroke="#83C2FF" stroke-width="1.5"/>
+<text x="76" y="45" fill="#E8F3FF" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700">VHI LABS</text>
+<text x="76" y="64" fill="#8FC5F4" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="2">PRODUCT STUDIO</text>
+<path d="M24 91H316" stroke="#438DD5" opacity=".35"/>
+<text x="24" y="116" fill="#DCEBFA" font-family="Segoe UI,Arial,sans-serif" font-size="12">Iniciativa construída em parceria</text>
+<text x="24" y="145" fill="#8FC5F4" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">VETHUB</text>
+<text x="24" y="173" fill="#8FC5F4" font-family="Segoe UI,Arial,sans-serif" font-size="10" letter-spacing="1.5">VITOR + INGRID</text>
+</svg>
