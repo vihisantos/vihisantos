@@ -17,8 +17,8 @@
 </p>
 
 <p align="center">
-  🎓 **Formado em Análise e Desenvolvimento de Sistemas (ADS)**<br/>
-  📚 Atualmente cursando pós-graduação em **Ciência de Dados e Inteligência Artificial**
+  🎓 **Concluindo Análise e Desenvolvimento de Sistemas (ADS)**<br/>
+  📚 Tenho interesse em pós-graduação em **Ciência de Dados e Inteligência Artificial**
 </p>
 
 ---
