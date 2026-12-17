@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs+%7C+Building+with+Ingrid;Desenvolvedor+Full+Stack;React+%7C+TypeScript+%7C+JavaScript;Node.js+%7C+Express+%7C+Python+%7C+Flask;Tauri+%7C+Rust+%7C+Vite+%7C+Tailwind;Sempre+aprendendo+coisas+novas!" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=8B5A2B&center=true&vCenter=true&width=600&lines=Founder+%40+Capybara+Holding;Founder+%40+Kosmo+Roll;VHI+Labs;Desenvolvedor+Full+Stack;React+%7C+TypeScript+%7C+JavaScript;Node.js+%7C+Express+%7C+Python+%7C+Flask;Tauri+%7C+Rust+%7C+Vite+%7C+Tailwind;Sempre+aprendendo+coisas+novas!" />
 </p>
 
 ---
@@ -11,7 +11,7 @@
 <p align="center"><img src="sobre-mim.svg" /></p>
 
 <p align="center">
-  Sou fundador da <strong>Capybara Holding</strong> e da <strong>Kosmo Roll</strong>, e construo a <strong>VHI Labs</strong> em parceria com a Ingrid.<br/>
+  Sou fundador da <strong>Capybara Holding</strong> e da <strong>Kosmo Roll</strong>, e desenvolvo a <strong>VHI Labs</strong>.<br/>
   Desenvolvedor Full Stack, com foco em criar produtos, aplicações e soluções digitais — do frontend ao backend e desktop.<br/>
   📍 Piracicaba - SP
 </p>
@@ -25,7 +25,7 @@
 
 <p align="center"><img src="organizacoes.svg" /></p>
 
-<p align="center">Construo iniciativas em diferentes áreas: <a href="https://github.com/Capybara-Holding-S-A"><strong>Capybara Holding</strong></a> e <a href="https://github.com/KOSMO-ROLL-CO"><strong>Kosmo Roll</strong></a>, das quais sou fundador, e <a href="https://github.com/VHI-Labs"><strong>VHI Labs</strong></a>, iniciativa que desenvolvo junto com a Ingrid.</p>
+<p align="center">Construo iniciativas em diferentes áreas: <a href="https://github.com/Capybara-Holding-S-A"><strong>Capybara Holding</strong></a> e <a href="https://github.com/KOSMO-ROLL-CO"><strong>Kosmo Roll</strong></a>, das quais sou fundador, e <a href="https://github.com/VHI-Labs"><strong>VHI Labs</strong></a>.</p>
 
 <p align="center">
   <a href="https://github.com/Capybara-Holding-S-A">
@@ -49,13 +49,65 @@
 
 ---
 
-<p align="center">Além das organizações, mantenho projetos próprios, incluindo o <a href="https://github.com/vihisantos/LabHub"><strong>LabHub</strong></a>, o <a href="https://github.com/vihisantos/ReservaLab-UAM"><strong>ReservaLab</strong></a> e meu <a href="https://github.com/vihisantos/My.Portfolio"><strong>portfólio pessoal</strong></a>.</p>
+<p align="center"><img src="projetos-destaque-tree.svg" /></p>
+
+## Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vihisantos/LabHub">LabHub</a></h3>
+      Plataforma de gestão e soluções internas, reunindo diferentes ferramentas e fluxos de trabalho.
+      <br/><br/>
+      <a href="https://github.com/vihisantos/LabHub"><img src="https://img.shields.io/badge/Ver%20projeto-556B2F?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vihisantos/ReservaLab-UAM">ReservaLab</a></h3>
+      Sistema voltado à organização e reserva de laboratórios.
+      <br/><br/>
+      <a href="https://github.com/vihisantos/ReservaLab-UAM"><img src="https://img.shields.io/badge/Ver%20projeto-556B2F?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vihisantos/My.Portfolio">My.Portfolio</a></h3>
+      Meu portfólio pessoal e espaço para apresentar meu trabalho.
+      <br/><br/>
+      <a href="https://github.com/vihisantos/My.Portfolio"><img src="https://img.shields.io/badge/Ver%20projeto-556B2F?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vihisantos/LoveFlows">LoveFlows</a></h3>
+      Projeto pessoal em desenvolvimento.
+      <br/><br/>
+      <a href="https://github.com/vihisantos/LoveFlows"><img src="https://img.shields.io/badge/Ver%20projeto-556B2F?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/vihisantos/Zapedia">Zapedia</a></h3>
+      Projeto pessoal de software.
+      <br/><br/>
+      <a href="https://github.com/vihisantos/Zapedia"><img src="https://img.shields.io/badge/Ver%20projeto-556B2F?style=for-the-badge&logo=github&logoColor=white" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>ColorFlicks <sub>Privado</sub></h3>
+      Projeto pessoal mantido em repositório privado.
+    </td>
+  </tr>
+</table>
+
+---
 
 <p align="center"><img src="github-stats.svg" /></p>
 
 <p align="center">
   <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vihisantos&theme=gruvbox" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vihisantos&layout=compact&langs_count=6&title_color=8B5A2B&text_color=556B2F&bg_color=00000000&hide_border=true" />
+</p>
+
+## Tecnologias mais usadas
+
+<p align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vihisantos&layout=compact&langs_count=8&title_color=8B5A2B&text_color=556B2F&bg_color=00000000&hide_border=true" />
 </p>
 
 <p align="center">
@@ -68,12 +120,6 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,svelte,nextjs,angular,nodejs,express,python,flask,tauri,rust,html,css,sass,vite,tailwind,git,github,vscode,figma,firebase,supabase,mongodb,mysql,sqlite,threejs" />
-</p>
-
----
-
-<p align="center">
-  <img src="projetos-destaque-tree.svg?v=2" width="100%" />
 </p>
 
 ---
