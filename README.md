@@ -29,20 +29,22 @@
 
 <p align="center">
   <a href="https://github.com/Capybara-Holding-S-A">
-    <img src="card-capybara.svg?v=3" width="230" />
+    <img src="card-capybara-v2.svg?v=1" width="32%" />
   </a>
-  &nbsp;&nbsp;
+  <a href="https://github.com/KOSMO-ROLL-CO">
+    <img src="card-kosmo.svg?v=1" width="32%" />
+  </a>
   <a href="https://github.com/VHI-Labs">
-    <img src="card-vhi.svg?v=3" width="230" />
+    <img src="card-vhi-v2.svg?v=1" width="32%" />
   </a>
 </p>
 
 <p align="center"><img src="projetos-orgs.svg" /></p>
 
 <p align="center">
-  <img src="org-capybara.svg?v=1" width="380" />
-  &nbsp;&nbsp;
-  <img src="org-vhi.svg?v=1" width="380" />
+  <img src="org-capybara.svg?v=2" width="32%" />
+  <img src="org-kosmo.svg?v=1" width="32%" />
+  <img src="org-vhi.svg?v=2" width="32%" />
 </p>
 
 ---
