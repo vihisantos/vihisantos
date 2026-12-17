@@ -49,8 +49,6 @@
 
 ---
 
-<p align="center"><img src="projetos-destaque-tree.svg" /></p>
-
 ## Projetos em destaque
 
 <table>
